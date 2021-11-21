@@ -8,5 +8,5 @@
       - [migration]()
       - [model]()
       - [module]()
-    - [project()
-    - [version()
+    - [project]()
+    - [version]()
