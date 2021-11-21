@@ -1,10 +1,10 @@
-# Add
-- [command](#command)
-- [controller](#controller)
-- [middleware](#middleware)
-- [migration](#migration)
-- [model](#model)
-- [module](#module)
+# List
+- [Command](#command)
+- [Controller](#controller)
+- [Middleware](#middleware)
+- [Migration](#migration)
+- [Model](#model)
+- [Module](#module)
 
 ### Description
 Used to create a new component of the existing project.
