@@ -1,0 +1,1 @@
+Xalwart CLI | Copyright (c) 2021 Yuriy Lisovskiy
