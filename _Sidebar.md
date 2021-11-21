@@ -1,5 +1,5 @@
 * Home
-* v0.1.0
+* 0.1.0
   - [Commands](%5B0.1.0%5D-Commands)
     - [add]()
       - [command]()
