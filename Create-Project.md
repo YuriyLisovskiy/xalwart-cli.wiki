@@ -1,5 +1,3 @@
-# Project
-
 ## Description
 Used to create a new project.
 
