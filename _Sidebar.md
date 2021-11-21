@@ -2,11 +2,11 @@
 * v0.1.0
   - Commands
     - add
-      - command
-      - controller
-      - middleware
-      - migration
-      - model
-      - module
-    - project
-    - version
+    - command
+    - controller
+    - middleware
+    - migration
+    - model
+    - module
+  - project
+  - version
