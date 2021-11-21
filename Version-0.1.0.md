@@ -1,4 +1,4 @@
-## Commands
+## List of Commands
 - [Add](#add)
   - [Command](#command)
   - [Controller](#controller)
