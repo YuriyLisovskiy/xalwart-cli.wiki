@@ -1,2 +1,1 @@
-## Versions
-* [v0.1.0](0.1.0-‐-Commands)
+## [v0.1.0](0.1.0-‐-Commands)
