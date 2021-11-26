@@ -23,7 +23,7 @@ Used to create a new project or component:
 
 | Flag     | Shorthand | Description     | Example | Required? (Y/N) |
 |----------|-----------|-----------------|---------|-----------------|
-| `--help` | `-h`      | Help for `add`. | `-h`    | N               |
+| `--help` | `-h`      | Help for `new`. | `-h`    | N               |
 
 **Examples**
 ```sh
