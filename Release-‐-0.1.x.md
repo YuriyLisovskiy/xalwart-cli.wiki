@@ -1,22 +1,23 @@
 ## List of Commands
-- [Add](#add)
+- [New](#new)
   - [Command](#command)
   - [Controller](#controller)
   - [Middleware](#middleware)
   - [Migration](#migration)
   - [Model](#model)
   - [Module](#module)
-- [Project](#project)
+  - [Project](#project)
 - [Version](#version)
 
-## Add
-Used to create a new component of the existing project:
+## New
+Used to create a new project or component:
 - [command](#command)
 - [controller](#controller)
 - [middleware](#middleware)
 - [migration](#migration)
 - [model](#model)
 - [module](#module)
+- [project](#project)
 
 **Flags**
 
@@ -26,7 +27,7 @@ Used to create a new component of the existing project:
 
 **Examples**
 ```sh
-xalwart add --help
+xalwart new --help
 ```
 
 ### Command
@@ -45,8 +46,8 @@ Command files will have a snake case value of the `name` flag as names by defaul
 
 **Examples**
 ```sh
-xalwart add command --name DumpModules
-xalwart add command -n RunServer -f run -o
+xalwart new command --name DumpModules
+xalwart new command -n RunServer -f run -o
 ```
 
 ### Controller
@@ -65,8 +66,8 @@ Controller files will have snake case `{name_flag}_controller` as names by defau
 
 **Examples**
 ```sh
-xalwart add controller --name products
-xalwart add controller -n Index -f index -o
+xalwart new controller --name products
+xalwart new controller -n Index -f index -o
 ```
 
 ### Middleware
@@ -86,8 +87,8 @@ Middleware files will have a snake case value of the `name` flag as names by def
 
 **Examples**
 ```sh
-xalwart add middleware --name CustomExceptionHandler -c
-xalwart add middleware -n Test -f index -o
+xalwart new middleware --name CustomExceptionHandler -c
+xalwart new middleware -n Test -f index -o
 ```
 
 ### Migration
@@ -110,8 +111,8 @@ In this case, the migration class will have the `Migration{number}_{ShortDescrip
 
 **Examples**
 ```sh
-xalwart add migration --name 001_CreatedUser
-xalwart add migration -n 001_Initial -f migration_001 -o -i
+xalwart new migration --name 001_CreatedUser
+xalwart new migration -n 001_Initial -f migration_001 -o -i
 ```
 
 ### Model
@@ -132,8 +133,8 @@ Model files will have a snake case value of the `name` flag as names by default.
 
 **Examples**
 ```sh
-xalwart add model --name Client
-xalwart add model -n Product -f product_model -o -j
+xalwart new model --name Client
+xalwart new model -n Product -f product_model -o -j
 ```
 
 ### Module
@@ -153,11 +154,11 @@ name from the value of the `name` flag.
 
 **Examples**
 ```sh
-xalwart add module --name Api
-xalwart add module -n core -f config -o
+xalwart new module --name Api
+xalwart new module -n core -f config -o
 ```
 
-## Project
+### Project
 Used to create a new project.
 
 **Flags**
@@ -176,8 +177,8 @@ Used to create a new project.
 **Examples**
 
 ```sh
-xalwart project -n TestProject
-xalwart project -n SecondProject -k 64 -o -s false
+xalwart new project -n TestProject
+xalwart new project -n SecondProject -k 64 -o -s false
 ```
 
 ## Version
